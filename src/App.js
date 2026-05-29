@@ -9,25 +9,47 @@ const PI =3.14159;
 const description ='the value of PI is approximately ${PI}.'; 
 
 const theme = <img src ={theming} alt="pic of moon" />;
+const element = React.createElement(
+  "button",
+  {
+    className: "btn" ,
+    onClick: () => alert("Clicked!"),
+
+  },
+  "click me"
+)
 
 const welcome =(props) => {
-  return <div>{props.childern}</div>
-}
+  return <div>{props.childern}</div>;
+  
+};
+
 
   return(
+  
     <div>
+      {theme}
+      <welcome>
+        <ul>
+          
+
+        </ul>
+        
+      </welcome>
+      
     
-      <h1>{message}</h1>
-      <p>{paragraph}</p>
+      
       <div>
         {theme}
         <p> {description}</p>
+        
       </div>
-
+      {element}
       
     </div>
   );
  
 }
+
 
 export default App;
